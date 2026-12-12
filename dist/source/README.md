@@ -8,7 +8,7 @@
 
 The public homepage is a vertical, scrollable watch feed of sourced clips. Select **Study this sequence** to enter the private editor. Notes autosave to the database. **Note this moment** pauses the YouTube player and captures a clip-relative timestamp. A publication preview separates private drafts from public studies. Publishing adds the reviewed notes to the searchable library immediately, without a deployment.
 
-The first five watch clips link to official uploads from Marvel Entertainment and James Bond 007. Footage is embedded from its publisher; the project does not download or host movie video. Embedding and autoplay can be limited by the publisher, browser or region; every clip includes a direct source link. Playback starts after a visitor selects a scene, then follows the feed with one player active at a time.
+The watch queue includes official scene clips and clearly labelled research references from Marvel Entertainment, James Bond 007, Star Wars and HBO. The first three priorities are the Trial of Seven, Luke vs Vader on Bespin, and Brienne vs the Hound. HBO making-of and cast-commentary references are explicitly distinguished from uninterrupted scene footage. Footage is embedded from its publisher; the project does not download or host movie video. Embedding and autoplay can be limited by the publisher, browser or region; every clip includes a direct source link. Playback starts after a visitor selects a scene, then follows the feed with one player active at a time.
 
 The six original sample studies remain explicitly illustrative. They are separate from real editor-published research. No test breakdowns are included in the live database.
 
