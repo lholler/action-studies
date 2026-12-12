@@ -19,3 +19,7 @@ Reference images are bundled for the educational archive with a link to their so
 ## Scope
 
 The archive studies cinematic storytelling. It does not provide instructions for attempting a stunt. Training questions are for qualified professionals in an appropriate supervised setting. No performer credit, equipment choice, safety method or production detail should be invented.
+
+## Watch feed and editorial publication
+
+Watch clips are sourced references and are marked awaiting breakdown until reviewed notes are published. The feed does not imply that a clip has been analysed. Editor-created notes remain private in D1 until the explicit publication step. Public snapshots and their revision history contain published text only. Confirmed timeline claims and named credits require a source URL; unknown credits remain blank. Local development and automated tests use separate databases and are not published to the live archive.

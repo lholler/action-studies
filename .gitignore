@@ -3,3 +3,6 @@ node_modules/
 .env*
 *.tar.gz
 .sites-runtime/
+
+.local/
+node_modules/

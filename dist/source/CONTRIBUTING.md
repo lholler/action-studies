@@ -15,7 +15,7 @@ Use the correction button on a study to draft a GitHub issue. Include the film o
 5. Cite the source next to each factual claim, including where possible the source timestamp or passage. Add a source and rights note for each image. Do not upload movie footage or assume a third-party still is covered by the code licence.
 6. Run `npm run build` and `npm run check`. Open a pull request describing your changes, sources and validation.
 
-The current six entries are illustrative only and the build enforces that status. Before adding a completed research entry, propose an evidence-schema change with claim-level citations and timestamp/edition fields; do not silently remove the illustrative labels.
+The current six repository entries are illustrative only. Never remove that label without replacing the sample text and offsets with reviewed research. Real entries require a viewing reference, source-backed credits, labelled timeline evidence and named source links. The owner can also write and publish studies through the private review workspace. Runtime studies are stored in the database and can be exported as Markdown; they are not automatically committed to GitHub. Private drafts never appear in the public index or history.
 
 ## Voice
 
@@ -27,4 +27,12 @@ Changes are reviewed through pull requests. Git commits and per-file history for
 
 ## Local development
 
-Node.js 20+; no dependencies. `npm run build`, `npm run check`, then `npm run dev`. Test search, combined filters, empty states, direct links, timeline controls, Markdown downloads and mobile layout when changing the interface.
+Node.js 22.13+ with node:sqlite support. Run `npm ci`, `npm run build`, `npm run check`, `npm test`, then `npm run dev`. The development server simulates editor sign-in and uses an ignored local SQLite database; deployed authentication is handled by Sites. Test search, combined filters, empty states, direct links, timeline controls, Markdown downloads and mobile layout when changing the interface.
+
+## Watch catalogue
+
+Add sourced clips in `content/clips/catalogue.json` with a unique ID, film/show, release year, YouTube video ID, publisher, source title and source URL. Verify the publisher and embedding availability. The catalogue contains source metadata, not performer credits or completed analysis. All clips start as awaiting breakdown until a reviewed study is published.
+
+## Database changes
+
+Update `db/schema.ts` and run `npm run db:generate`. Inspect and commit the SQL and Drizzle metadata. Migrations must be bounded schema changes; do not seed film or test records in migrations. Append new migrations rather than editing applied history.
