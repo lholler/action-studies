@@ -1,0 +1,439 @@
+[
+  {
+    "order": 1,
+    "slug": "the-matrix-dojo",
+    "film": "The Matrix",
+    "year": 1999,
+    "type": "Movie",
+    "title": "The dojo fight",
+    "description": "A conversation in movement. Confidence, control and the space between two performers.",
+    "disciplines": [
+      "Martial arts",
+      "Wirework"
+    ],
+    "movements": [
+      "Kicks",
+      "Hand-to-hand"
+    ],
+    "style": "Wide framing",
+    "image": "matrix.jpg",
+    "imageUrl": "https://cdn.culturagenial.com/imagens/morpheusneofight-cke.jpg",
+    "imageSource": "https://www.culturagenial.com/filme-the-matrix/",
+    "sourceTitle": "The Matrix — Hong Kong cinema influences",
+    "sourceUrl": "https://www.thecompanion.app/the-matrix-hong-kong-martial-arts/",
+    "sourceKind": "Commentary",
+    "theme": "Confidence and control",
+    "context": "A training encounter provides a way to explore the relationship between a mentor and a student. This sample study asks how a change in confidence can become visible before it is expressed in dialogue.",
+    "learning": "The pauses between movements could be as revealing as the movements themselves. I want to look more closely at the way a performer can communicate confidence through stillness.",
+    "question": "Which moments use a double, a wire-assisted performance or another filmmaking technique? I would need sequence-specific credits and behind-the-scenes evidence before identifying any of these.",
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "Establishing the space",
+        "text": "A wide composition offers a way to compare the performers’ positions. In a full study, I would log how often both bodies remain readable in the same frame.",
+        "category": "Framing"
+      },
+      {
+        "time": "00:18",
+        "title": "A difference in intention",
+        "text": "Look at the contrast between an exploratory movement and a composed response. Could posture tell us who feels in control?",
+        "category": "Performance"
+      },
+      {
+        "time": "00:42",
+        "title": "The exchange",
+        "text": "A useful study question is whether each reaction completes the other performer’s movement, making the exchange feel like one connected phrase.",
+        "category": "Movement"
+      },
+      {
+        "time": "01:08",
+        "title": "A change of rhythm",
+        "text": "I would compare the length of a held moment with the pace of the next exchange. The difference may make the acceleration feel stronger.",
+        "category": "Editing"
+      },
+      {
+        "time": "01:36",
+        "title": "Character in the reset",
+        "text": "After the action, the way a character returns to stillness may reveal a shift in confidence. This is a question to check against the scene.",
+        "category": "Character"
+      }
+    ],
+    "imageAlt": "Reference image for The Matrix — The dojo fight",
+    "body": "\n## Overview\n\nA training encounter provides a way to explore the relationship between a mentor and a student. This sample study asks how a change in confidence can become visible before it is expressed in dialogue.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **confidence and control**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nA conversation in movement. Confidence, control and the space between two performers. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is wide framing. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nWhich moments use a double, a wire-assisted performance or another filmmaking technique? I would need sequence-specific credits and behind-the-scenes evidence before identifying any of these.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nThe pauses between movements could be as revealing as the movements themselves. I want to look more closely at the way a performer can communicate confidence through stillness.\n\n### A question I still have\n\nWhich moments use a double, a wire-assisted performance or another filmmaking technique? I would need sequence-specific credits and behind-the-scenes evidence before identifying any of these.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/the-matrix-dojo.md"
+  },
+  {
+    "order": 2,
+    "slug": "kill-bill-blue-leaves",
+    "film": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "type": "Movie",
+    "title": "The House of Blue Leaves",
+    "description": "Silhouette, swordplay and a masterclass in making movement legible.",
+    "disciplines": [
+      "Swordplay",
+      "Martial arts"
+    ],
+    "movements": [
+      "Weapon work",
+      "Footwork"
+    ],
+    "style": "Silhouette",
+    "image": "kill-bill.jpg",
+    "imageUrl": "https://cdn.theasc.com/Kill-Bill-Silhouette-Fight.jpg",
+    "imageSource": "https://ascmag.com/articles/kill-bill-a-bride-vows-revenge",
+    "sourceTitle": "American Cinematographer — A Bride Vows Revenge",
+    "sourceUrl": "https://ascmag.com/articles/kill-bill-a-bride-vows-revenge",
+    "sourceKind": "Interview",
+    "theme": "Reading the silhouette",
+    "context": "This illustrative study focuses on visual legibility in an ensemble fight. Rather than reconstruct the choreography, it asks how shape, spacing and colour direct attention.",
+    "learning": "Reducing a performance to an outline might make its intention easier to read. I want to study how distance between performers changes the clarity of a crowded frame.",
+    "question": "How were lighting, blocking and exposure planned together? The cinematography interview is a starting point; precise production claims still need a passage-level citation.",
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "A graphic change",
+        "text": "The sample begins with a question about the transition into silhouette: how does reducing visual detail change where the eye goes?",
+        "category": "Framing"
+      },
+      {
+        "time": "00:16",
+        "title": "Reading the outline",
+        "text": "Look for moments when a clear gap between a weapon and a body makes the shape of an action readable.",
+        "category": "Movement"
+      },
+      {
+        "time": "00:35",
+        "title": "Attention in a crowd",
+        "text": "I would trace the focal point across the composition and compare it with the timing of each performer’s entrance.",
+        "category": "Choreography"
+      },
+      {
+        "time": "00:57",
+        "title": "A held composition",
+        "text": "A wider frame can invite the viewer to follow the whole body. The full study would check how long that clarity is sustained.",
+        "category": "Camera"
+      },
+      {
+        "time": "01:22",
+        "title": "Rhythm and punctuation",
+        "text": "I want to compare changes in movement with changes in music and effects, treating sound as part of the visual rhythm.",
+        "category": "Sound"
+      }
+    ],
+    "imageAlt": "Reference image for Kill Bill: Vol. 1 — The House of Blue Leaves",
+    "body": "\n## Overview\n\nThis illustrative study focuses on visual legibility in an ensemble fight. Rather than reconstruct the choreography, it asks how shape, spacing and colour direct attention.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **reading the silhouette**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nSilhouette, swordplay and a masterclass in making movement legible. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is silhouette. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nHow were lighting, blocking and exposure planned together? The cinematography interview is a starting point; precise production claims still need a passage-level citation.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nReducing a performance to an outline might make its intention easier to read. I want to study how distance between performers changes the clarity of a crowded frame.\n\n### A question I still have\n\nHow were lighting, blocking and exposure planned together? The cinematography interview is a starting point; precise production claims still need a passage-level citation.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/kill-bill-blue-leaves.md"
+  },
+  {
+    "order": 3,
+    "slug": "casino-royale-chase",
+    "film": "Casino Royale",
+    "year": 2006,
+    "type": "Movie",
+    "title": "The construction site chase",
+    "description": "Two characters, two ways through a space. Movement as an introduction.",
+    "disciplines": [
+      "Parkour",
+      "High falls"
+    ],
+    "movements": [
+      "Vaults",
+      "Running"
+    ],
+    "style": "Dynamic tracking",
+    "image": "casino-royale.jpg",
+    "imageUrl": "https://i.ytimg.com/vi/NMNlIj3CU28/maxresdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=NMNlIj3CU28",
+    "sourceTitle": "James Bond 007 — Mollaka Chase",
+    "sourceUrl": "https://www.youtube.com/watch?v=NMNlIj3CU28",
+    "sourceKind": "Official footage",
+    "theme": "Two ways through a space",
+    "context": "A pursuit can introduce character through the way each person responds to the same environment. This sample proposes a comparison of movement qualities rather than a technical explanation of the stunts.",
+    "learning": "The same obstacle can become two different character choices. I want to look at how the framing lets us compare those choices without losing the geography.",
+    "question": "Where does the edit switch between actor and double? That cannot be established from appearance alone; sequence-specific evidence is still needed.",
+    "confirmedActor": {
+      "name": "Sébastien Foucan — Mollaka",
+      "source": "https://www.007.com/the-films/casino-royale"
+    },
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "Introducing the pursuit",
+        "text": "The proposed study begins by mapping the relationship between pursuer, pursued and destination.",
+        "category": "Context"
+      },
+      {
+        "time": "00:21",
+        "title": "A route becomes a choice",
+        "text": "Compare the way each character negotiates an obstacle. What does the difference suggest about temperament?",
+        "category": "Character"
+      },
+      {
+        "time": "00:46",
+        "title": "The body and the frame",
+        "text": "Look for framing that reveals the body’s full path through a space. Does it help the audience anticipate the next movement?",
+        "category": "Camera"
+      },
+      {
+        "time": "01:12",
+        "title": "Keeping the geography",
+        "text": "I would sketch the screen direction before and after each cut to check how the chase remains understandable.",
+        "category": "Continuity"
+      },
+      {
+        "time": "01:44",
+        "title": "The sound of effort",
+        "text": "Footsteps, breath and impacts offer a possible second layer of physical storytelling. Their precise timing needs a viewing log.",
+        "category": "Sound"
+      }
+    ],
+    "imageAlt": "Reference image for Casino Royale — The construction site chase",
+    "body": "\n## Overview\n\nA pursuit can introduce character through the way each person responds to the same environment. This sample proposes a comparison of movement qualities rather than a technical explanation of the stunts.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **two ways through a space**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nTwo characters, two ways through a space. Movement as an introduction. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is dynamic tracking. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nWhere does the edit switch between actor and double? That cannot be established from appearance alone; sequence-specific evidence is still needed.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nThe same obstacle can become two different character choices. I want to look at how the framing lets us compare those choices without losing the geography.\n\n### A question I still have\n\nWhere does the edit switch between actor and double? That cannot be established from appearance alone; sequence-specific evidence is still needed.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/casino-royale-chase.md"
+  },
+  {
+    "order": 4,
+    "slug": "fury-road-war-rig",
+    "film": "Mad Max: Fury Road",
+    "year": 2015,
+    "type": "Movie",
+    "title": "On the War Rig",
+    "description": "Finding clarity inside chaos. Bodies, vehicles and a relentless forward momentum.",
+    "disciplines": [
+      "Vehicle stunts",
+      "High falls"
+    ],
+    "movements": [
+      "Vehicle transfers",
+      "Falls"
+    ],
+    "style": "Centre framing",
+    "image": "fury-road.jpg",
+    "imageUrl": "https://www.artofvfx.com/MAD_MAX/MMFR_ILOURA_VFX_27B.jpg",
+    "imageSource": "https://www.artofvfx.com/mad-max-fury-road-tom-wood-vfx-supervisor-iloura/",
+    "sourceTitle": "The Art of VFX — Tom Wood / Iloura",
+    "sourceUrl": "https://www.artofvfx.com/mad-max-fury-road-tom-wood-vfx-supervisor-iloura/",
+    "sourceKind": "Interview",
+    "theme": "Clarity inside chaos",
+    "context": "A moving vehicle creates a changing stage for action. This sample asks how the viewer follows a person, an object and a direction of travel across rapidly changing images.",
+    "learning": "A complicated image does not have to create a complicated reading experience. I want to understand how the centre of attention moves from shot to shot.",
+    "question": "Which elements are practical, digitally enhanced or fully digital? The finished image alone cannot answer that; I would match individual shots to production interviews.",
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "A moving stage",
+        "text": "First, identify the vehicle’s direction and the relationship between bodies and the moving environment.",
+        "category": "Geography"
+      },
+      {
+        "time": "00:19",
+        "title": "Following the focal point",
+        "text": "The full study would mark where the main action sits in each composition and compare successive shots.",
+        "category": "Composition"
+      },
+      {
+        "time": "00:41",
+        "title": "A transfer of attention",
+        "text": "An object or a glance can shift attention to another performer. I want to check whether the edit follows that handoff.",
+        "category": "Performance"
+      },
+      {
+        "time": "01:03",
+        "title": "Practical or digital?",
+        "text": "Treat any identification of an effect as a question until a behind-the-scenes source supports the specific shot.",
+        "category": "Open question"
+      },
+      {
+        "time": "01:28",
+        "title": "A breath within momentum",
+        "text": "I would look for quieter frames and compare how they change the feeling of the next burst of action.",
+        "category": "Pacing"
+      }
+    ],
+    "imageAlt": "Reference image for Mad Max: Fury Road — On the War Rig",
+    "body": "\n## Overview\n\nA moving vehicle creates a changing stage for action. This sample asks how the viewer follows a person, an object and a direction of travel across rapidly changing images.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **clarity inside chaos**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nFinding clarity inside chaos. Bodies, vehicles and a relentless forward momentum. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is centre framing. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nWhich elements are practical, digitally enhanced or fully digital? The finished image alone cannot answer that; I would match individual shots to production interviews.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nA complicated image does not have to create a complicated reading experience. I want to understand how the centre of attention moves from shot to shot.\n\n### A question I still have\n\nWhich elements are practical, digitally enhanced or fully digital? The finished image alone cannot answer that; I would match individual shots to production interviews.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/fury-road-war-rig.md"
+  },
+  {
+    "order": 5,
+    "slug": "daredevil-hallway",
+    "film": "Daredevil",
+    "year": 2015,
+    "type": "TV show",
+    "title": "The hallway fight",
+    "episode": "S01 · E02 — Cut Man",
+    "description": "Exhaustion as storytelling. The small moments that make a hero feel human.",
+    "disciplines": [
+      "Screen combat",
+      "Martial arts"
+    ],
+    "movements": [
+      "Hand-to-hand",
+      "Reactions"
+    ],
+    "style": "Long take",
+    "image": "daredevil.jpg",
+    "imageUrl": "https://2.bp.blogspot.com/-bkKI_qzdx4M/VSxZ9XaGmlI/AAAAAAAAMQs/B8kaHm9ebXA/s1600/daredevil-cut-man-single-take-fight-scene-middle-1275x715.png",
+    "imageSource": "https://afistfulofsoundtracks.blogspot.com/2015/04/marvel-one-shot-netflixs-daredevil.html",
+    "sourceTitle": "Inverse — Breaking Down the One-Shot Fight Scenes",
+    "sourceUrl": "https://www.inverse.com/article/13243-breaking-down-the-one-shot-fight-scenes-in-netflix-s-daredevil",
+    "sourceKind": "Commentary",
+    "theme": "The performance of exhaustion",
+    "context": "A confined setting invites a study of endurance and vulnerability. This illustrative entry asks how a performance can retain the physical consequences of an earlier exchange.",
+    "learning": "A reaction can carry forward instead of ending with a single impact. I want to study the continuity of breath, posture and hesitation across a sequence.",
+    "question": "Does an apparently continuous shot contain concealed transitions? I would need production evidence before calling the sequence an unbroken take.",
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "A confined space",
+        "text": "Start with the width of the corridor and the limited routes through it. How do those constraints shape the viewer’s expectations?",
+        "category": "Framing"
+      },
+      {
+        "time": "00:24",
+        "title": "Effort remains visible",
+        "text": "Watch for whether breathing and posture carry the effect of one exchange into the next.",
+        "category": "Physical acting"
+      },
+      {
+        "time": "00:51",
+        "title": "A pause with a purpose",
+        "text": "A pause may communicate recovery, determination or uncertainty. The context around it matters.",
+        "category": "Performance"
+      },
+      {
+        "time": "01:17",
+        "title": "Action beyond the frame",
+        "text": "The sample asks how off-screen impacts and movement make the setting feel larger than the visible corridor.",
+        "category": "Sound"
+      },
+      {
+        "time": "01:49",
+        "title": "Carrying the consequences",
+        "text": "I want to compare the character’s first and final movements. Has the physical performance changed in a way that tells a story?",
+        "category": "Continuity"
+      }
+    ],
+    "imageAlt": "Reference image for Daredevil — The hallway fight",
+    "body": "\n## Overview\n\nA confined setting invites a study of endurance and vulnerability. This illustrative entry asks how a performance can retain the physical consequences of an earlier exchange.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **the performance of exhaustion**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nExhaustion as storytelling. The small moments that make a hero feel human. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is long take. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nDoes an apparently continuous shot contain concealed transitions? I would need production evidence before calling the sequence an unbroken take.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nA reaction can carry forward instead of ending with a single impact. I want to study the continuity of breath, posture and hesitation across a sequence.\n\n### A question I still have\n\nDoes an apparently continuous shot contain concealed transitions? I would need production evidence before calling the sequence an unbroken take.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/daredevil-hallway.md"
+  },
+  {
+    "order": 6,
+    "slug": "fallout-rooftops",
+    "film": "Mission: Impossible — Fallout",
+    "year": 2018,
+    "type": "Movie",
+    "title": "Across the rooftops",
+    "description": "A pursuit written in urgency. Running, commitment and the geography of a chase.",
+    "disciplines": [
+      "Parkour",
+      "High falls"
+    ],
+    "movements": [
+      "Running",
+      "Jumps"
+    ],
+    "style": "Dynamic tracking",
+    "image": "fallout.jpg",
+    "imageUrl": "https://i.ytimg.com/vi/M9XZ07XlsEw/maxresdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=M9XZ07XlsEw",
+    "sourceTitle": "Moviefone — Rooftop Run, commentary excerpt",
+    "sourceUrl": "https://www.moviefone.com/news/mission-impossible-fallout-tom-cruise-exclusive-clip/",
+    "sourceKind": "Commentary",
+    "theme": "A performance of urgency",
+    "context": "A chase can make determination visible through a sustained physical task. This sample proposes a study of running as performance, with attention to distance, effort and screen direction.",
+    "learning": "Running has a performance vocabulary of its own. I want to compare how gaze, arm movement and changes in pace communicate a character’s urgency.",
+    "question": "How were separate locations connected into a coherent route? A location list is not enough to establish the editing decisions; a shot-by-shot comparison is needed.",
+    "illustrative": true,
+    "performers": [
+      "Not yet verified"
+    ],
+    "coordinators": [
+      "Not yet verified"
+    ],
+    "updated": "2026-12-12",
+    "version": "0.1",
+    "timeline": [
+      {
+        "time": "00:00",
+        "title": "Establishing a destination",
+        "text": "The opening study question is how the sequence gives the viewer a clear place to look and a reason to keep moving.",
+        "category": "Context"
+      },
+      {
+        "time": "00:22",
+        "title": "Running as acting",
+        "text": "Compare gaze and posture across changes of pace. What makes the effort feel character-specific?",
+        "category": "Performance"
+      },
+      {
+        "time": "00:48",
+        "title": "Anticipating the gap",
+        "text": "I would record when an obstacle becomes visible to the audience, relative to the character’s approach.",
+        "category": "Framing"
+      },
+      {
+        "time": "01:13",
+        "title": "Connecting spaces",
+        "text": "A useful continuity exercise is to map screen direction on either side of each transition.",
+        "category": "Editing"
+      },
+      {
+        "time": "01:39",
+        "title": "Sound and urgency",
+        "text": "The relationship between breath, footsteps, score and dialogue may shape how close the pursuer feels.",
+        "category": "Sound"
+      }
+    ],
+    "imageAlt": "Reference image for Mission: Impossible — Fallout — Across the rooftops",
+    "body": "\n## Overview\n\nA chase can make determination visible through a sustained physical task. This sample proposes a study of running as performance, with attention to distance, effort and screen direction.\n\n### Viewing reference\n\nFilm-edition timestamps have not been logged. The timeline below uses illustrative scene-relative offsets to demonstrate the notebook format. They do not identify moments in a particular release or linked video.\n\n### Narrative context\n\nThe starting question for this study is **a performance of urgency**. This draft is a proposed line of enquiry, not a completed viewing analysis.\n\n## Performance analysis\n\n### Physical acting and reactions\n\nLook at posture, breath, gaze and the way an action continues into a reaction. A completed study would connect each observation to an exact shot and describe what is visible before interpreting what it means.\n\n### Character and emotional storytelling\n\nA pursuit written in urgency. Running, commitment and the geography of a chase. This is the proposed focus for the study, rather than a claim about the performers’ intentions.\n\n### Rhythm and pacing\n\nCompare acceleration, hesitation and recovery. Ask how the duration of a pause changes the emotional reading of the movement that follows.\n\n## Filmmaking analysis\n\n### Camera movement and composition\n\nThe proposed visual lens is dynamic tracking. Log shot size, camera position and screen direction, then describe how those choices help or complicate the reading of the action.\n\n### Editing and continuity\n\nTrack the position of people and objects across cuts. An apparent match is a visible observation; an explanation of how it was achieved requires a production source.\n\n### Visual and practical effects\n\nHow were separate locations connected into a coherent route? A location list is not enough to establish the editing decisions; a shot-by-shot comparison is needed.\n\n### Creative decisions\n\nAn interview can support a claim about intent, but only where it addresses the relevant sequence. No interview-based production claims have been added to this illustrative entry.\n\n## Personal learning notes\n\n### What stood out / what I want to learn\n\nRunning has a performance vocabulary of its own. I want to compare how gaze, arm movement and changes in pace communicate a character’s urgency.\n\n### A question I still have\n\nHow were separate locations connected into a coherent route? A location list is not enough to establish the editing decisions; a shot-by-shot comparison is needed.\n\n### To explore in professional training\n\nAsk a qualified instructor how physical storytelling, reactions and awareness of the camera are developed in an appropriate supervised training environment. These notes discuss cinema and do not provide instructions for performing a stunt.\n",
+    "markdown": "content/fallout-rooftops.md"
+  }
+]

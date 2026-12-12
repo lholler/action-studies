@@ -1,0 +1,17 @@
+name: Suggest a correction
+description: Help improve a credit, observation or source.
+title: "Correction: "
+body:
+  - type: input
+    id: study
+    attributes:
+      label: Study URL, film and scene
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction and supporting source
+      description: Include the viewing edition and timestamp where relevant.
+    validations:
+      required: true
