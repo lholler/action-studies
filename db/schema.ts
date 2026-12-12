@@ -24,3 +24,17 @@ export const publicationRevisions = sqliteTable('publication_revisions', {
   payload: text('payload').notNull(),
   publishedAt: text('published_at').notNull(),
 }, table => [primaryKey({ columns: [table.slug, table.version] })]);
+
+export const practiceTakes = sqliteTable('practice_takes', {
+ id: text('id').primaryKey(),
+ ownerId: text('owner_id').notNull(),
+ title: text('title').notNull(),
+ notes: text('notes').notNull(),
+ tags: text('tags').notNull(),
+ objectKey: text('object_key').notNull(),
+ mime: text('mime').notNull(),
+ fileName: text('file_name').notNull(),
+ expectedSize: integer('expected_size').notNull(),
+ status: text('status').notNull().default('pending'),
+ createdAt: text('created_at').notNull(),
+});

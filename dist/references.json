@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Mortal Kombat II",
+    "film": "Mortal Kombat II",
+    "year": 2026,
+    "type": "Movie",
+    "tags": [
+      "Screen combat",
+      "Martial arts",
+      "Choreography"
+    ],
+    "url": "https://www.mortalkombatmovie.com/home/",
+    "question": "How do different characters communicate their identity through movement?",
+    "source": "Warner Bros. / New Line \u00b7 official film site"
+  },
+  {
+    "title": "Ballerina",
+    "film": "Ballerina",
+    "year": 2025,
+    "type": "Movie",
+    "tags": [
+      "Screen combat",
+      "Choreography"
+    ],
+    "url": "https://www.lionsgatepublicity.com/theatrical/ballerina",
+    "question": "How does movement establish the central character?",
+    "source": "Lionsgate \u00b7 official film information"
+  },
+  {
+    "title": "Rebel Ridge",
+    "film": "Rebel Ridge",
+    "year": 2024,
+    "type": "Movie",
+    "tags": [
+      "Screen combat",
+      "Performance"
+    ],
+    "url": "https://www.netflix.com/title/81157729",
+    "question": "How does a scene build tension before physical action?",
+    "source": "Netflix \u00b7 official film page"
+  },
+  {
+    "title": "Monkey Man",
+    "film": "Monkey Man",
+    "year": 2024,
+    "type": "Movie",
+    "tags": [
+      "Screen combat",
+      "Camera movement"
+    ],
+    "url": "https://www.universalpicturesathome.com/movies/monkey-man",
+    "question": "How do framing and rhythm shape the feeling of impact?",
+    "source": "Universal \u00b7 official film page"
+  },
+  {
+    "title": "The Fall Guy",
+    "film": "The Fall Guy",
+    "year": 2024,
+    "type": "Movie",
+    "tags": [
+      "Stunt performance",
+      "Practical effects"
+    ],
+    "url": "https://www.universalpicturesathome.com/movies/the-fall-guy-2024",
+    "question": "How does a film make stunt performance part of its story?",
+    "source": "Universal \u00b7 official film page"
+  }
+]

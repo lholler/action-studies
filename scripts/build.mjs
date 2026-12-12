@@ -11,7 +11,8 @@ if(new Set(entries.map(e=>e.slug)).size!==entries.length)throw new Error('Duplic
 const clips=JSON.parse(await readFile('content/clips/catalogue.json','utf8'));
 if(new Set(clips.map(c=>c.id)).size!==clips.length)throw new Error('Duplicate clip');
 for(const c of clips)if(!/^[a-z0-9-]+$/.test(c.id)||!/^[\w-]{11}$/.test(c.videoId)||!c.sourceUrl.startsWith('https://www.youtube.com/watch?v='))throw new Error(`Invalid clip ${c.id}`);
-await copyFile('worker/model.js','web/model.js');
+for(const f of ['model.js','tags.js'])await copyFile('worker/'+f,'web/'+f);
+await copyFile('content/references.json','web/references.json');
 await rm('dist',{recursive:true,force:true});await cp('web','dist',{recursive:true});
 await mkdir('dist/content',{recursive:true});await mkdir('dist/source',{recursive:true});await mkdir('dist/server',{recursive:true});await mkdir('dist/.openai',{recursive:true});
 await writeFile('dist/library.json',JSON.stringify(entries.sort((a,b)=>a.order-b.order),null,2));
@@ -20,6 +21,6 @@ for(const file of ['README.md','CONTRIBUTING.md','LICENSE','CONTENT_POLICY.md'])
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.md':'text/markdown; charset=utf-8'};
 const assets={};async function walk(dir){for(const entry of await readdir(dir,{withFileTypes:true})){if(['server','.openai'].includes(entry.name))continue;const file=path.join(dir,entry.name);if(entry.isDirectory())await walk(file);else assets[path.relative('dist',file)]={type:types[path.extname(file)]||'text/plain; charset=utf-8',data:(await readFile(file)).toString('base64')};}}await walk('dist');
 await writeFile('dist/server/bundle.js',`export const ASSETS=${JSON.stringify(assets)};\nexport const SEEDS=${JSON.stringify(entries)};\nexport const CLIPS=${JSON.stringify(clips)};\n`);
-await copyFile('worker/index.js','dist/server/index.js');await copyFile('worker/model.js','dist/server/model.js');
+for(const f of ['index.js','model.js','tags.js','take3.js'])await copyFile('worker/'+f,'dist/server/'+f);
 await copyFile('.openai/hosting.json','dist/.openai/hosting.json');await cp('drizzle','dist/.openai/drizzle',{recursive:true});
 console.log(`Built Worker, ${clips.length} sourced clips and ${entries.length} illustrative Markdown studies.`);

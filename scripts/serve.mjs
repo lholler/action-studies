@@ -1,5 +1,6 @@
 import http from 'node:http';
 import {mkdirSync} from 'node:fs';
+import {localBucket} from './local-bucket.mjs';
 import worker from '../dist/server/index.js';
 import {localDatabase} from './local-db.mjs';
 mkdirSync('.local',{recursive:true});const DB=localDatabase('.local/notebook.sqlite');
@@ -15,6 +16,6 @@ http.createServer(async(req,res)=>{
   if(url.pathname==='/signin-with-chatgpt'){res.writeHead(302,{'Set-Cookie':'local_editor=1; Path=/; HttpOnly; SameSite=Lax','Location':url.searchParams.get('return_to')?.startsWith('/#')?url.searchParams.get('return_to'):'/#/notebook'});return res.end();}
   if(url.pathname==='/signout-with-chatgpt'){res.writeHead(302,{'Set-Cookie':'local_editor=; Path=/; Max-Age=0; HttpOnly','Location':'/'});return res.end();}
   const body=Buffer.concat(chunks);const request=new Request(url,{method:req.method,headers,...(body.length?{body,duplex:'half'}:{})});
-  const response=await worker.fetch(request,{DB,EDITOR_EMAIL:editorEmail});res.writeHead(response.status,Object.fromEntries(response.headers));res.end(Buffer.from(await response.arrayBuffer()));
+  const response=await worker.fetch(request,{DB,BUCKET:localBucket('.local/practice'),EDITOR_EMAIL:editorEmail});res.writeHead(response.status,Object.fromEntries(response.headers));res.end(Buffer.from(await response.arrayBuffer()));
  }catch(e){console.error(e);res.writeHead(500);res.end('Preview request failed');}
 }).listen(port,'127.0.0.1',()=>console.log(`Local: http://localhost:${port}\nLocal sign-in simulates the editor. Hosted authentication is handled by Sites.`));

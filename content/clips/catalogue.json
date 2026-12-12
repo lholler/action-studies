@@ -5,29 +5,36 @@
     "year": 2026,
     "type": "TV show",
     "title": "The Trial of Seven",
-    "episode": "S01 · E05 — In the Name of the Mother",
+    "episode": "S01 \u00b7 E05 \u2014 In the Name of the Mother",
     "videoId": "Sh9nlT6-LBY",
     "publisher": "Game of Thrones / HBO",
     "collection": "Westeros",
     "priority": true,
     "sourceKind": "Behind the scenes",
     "sourceLabel": "Official making-of reference",
-    "sourceTitle": "A Knight in the Making — Episodes 4–6 | HBO",
+    "sourceTitle": "A Knight in the Making \u2014 Episodes 4\u20136 | HBO",
     "sourceUrl": "https://www.youtube.com/watch?v=Sh9nlT6-LBY",
-    "description": "A planned study of the Trial of Seven. HBO’s making-of film is the research reference here; it is not the uninterrupted episode scene.",
+    "description": "A planned study of the Trial of Seven. HBO\u2019s making-of film is the research reference here; it is not the uninterrupted episode scene.",
     "image": "https://i.ytimg.com/vi/Sh9nlT6-LBY/hqdefault.jpg",
-    "referenceNote": "This player contains HBO’s making-of material for episodes 4–6. Timestamps captured here refer to that reference, not to the episode.",
+    "referenceNote": "This player contains HBO\u2019s making-of material for episodes 4\u20136. Timestamps captured here refer to that reference, not to the episode.",
     "companionSources": [
       {
-        "title": "Inside the Episode — Season 1 Episode 5 | HBO",
+        "title": "Inside the Episode \u2014 Season 1 Episode 5 | HBO",
         "url": "https://www.youtube.com/watch?v=9465Z_ZtJsM",
         "kind": "Behind the scenes"
       },
       {
-        "title": "A Knight of the Seven Kingdoms — official series page",
+        "title": "A Knight of the Seven Kingdoms \u2014 official series page",
         "url": "https://www.hbomax.com/ad/en/show/3507a932-eace-46ea-bfe1-638ae819fa12",
         "kind": "Reference"
       }
+    ],
+    "tags": [
+      "Screen combat",
+      "Sword fighting",
+      "Swords",
+      "Ensemble action",
+      "Performance"
     ]
   },
   {
@@ -42,17 +49,25 @@
     "priority": true,
     "sourceKind": "Official footage",
     "sourceLabel": "Official scene clip",
-    "sourceTitle": "Luke Skywalker vs. Darth Vader: Duel on Bespin — Official Clip",
+    "sourceTitle": "Luke Skywalker vs. Darth Vader: Duel on Bespin \u2014 Official Clip",
     "sourceUrl": "https://www.youtube.com/watch?v=G0UHmCtnWng",
     "description": "An iconic lightsaber duel, ready for your own observations on movement, character and framing.",
     "image": "https://i.ytimg.com/vi/G0UHmCtnWng/hqdefault.jpg",
     "companionSources": [
       {
-        "title": "You Are Not a Jedi Yet — StarWars.com",
+        "title": "You Are Not a Jedi Yet \u2014 StarWars.com",
         "url": "https://www.starwars.com/video/you-are-not-a-jedi-yet",
         "kind": "Official footage"
       }
-    ]
+    ],
+    "tags": [
+      "Screen combat",
+      "Sword fighting",
+      "Lightsabers",
+      "Duel",
+      "Choreography"
+    ],
+    "era": "Original trilogy"
   },
   {
     "id": "game-thrones-brienne-hound",
@@ -60,18 +75,25 @@
     "year": 2014,
     "type": "TV show",
     "title": "Brienne vs the Hound",
-    "episode": "S04 · E10 — The Children",
+    "episode": "S04 \u00b7 E10 \u2014 The Children",
     "videoId": "oLOwWv2hKI0",
     "publisher": "Game of Thrones / HBO",
     "collection": "Westeros",
     "priority": true,
     "sourceKind": "Professional commentary",
     "sourceLabel": "Official cast commentary",
-    "sourceTitle": "Season 4 Episode 10 — Brienne vs. the Hound | HBO",
+    "sourceTitle": "Season 4 Episode 10 \u2014 Brienne vs. the Hound | HBO",
     "sourceUrl": "https://www.youtube.com/watch?v=oLOwWv2hKI0",
-    "description": "A planned study of the confrontation in The Children, with HBO’s cast commentary as a starting source. This reference is not the full fight.",
+    "description": "A planned study of the confrontation in The Children, with HBO\u2019s cast commentary as a starting source. This reference is not the full fight.",
     "image": "https://i.ytimg.com/vi/oLOwWv2hKI0/hqdefault.jpg",
-    "referenceNote": "This player contains HBO’s cast commentary, with excerpts. Captured timestamps refer to the commentary video, not the complete episode scene."
+    "referenceNote": "This player contains HBO\u2019s cast commentary, with excerpts. Captured timestamps refer to the commentary video, not the complete episode scene.",
+    "tags": [
+      "Screen combat",
+      "Sword fighting",
+      "Swords",
+      "Duel",
+      "Performance"
+    ]
   },
   {
     "id": "shang-chi-bus",
@@ -82,10 +104,18 @@
     "videoId": "YXV0zndSYKo",
     "publisher": "Marvel Entertainment",
     "collection": "Marvel",
-    "sourceTitle": "Shang-Chi Bus Fight — Official Clip",
+    "sourceTitle": "Shang-Chi Bus Fight \u2014 Official Clip",
     "sourceUrl": "https://www.youtube.com/watch?v=YXV0zndSYKo",
     "description": "An official clip to watch closely, revisit and turn into a study of your own.",
-    "image": "https://i.ytimg.com/vi/YXV0zndSYKo/hqdefault.jpg"
+    "image": "https://i.ytimg.com/vi/YXV0zndSYKo/hqdefault.jpg",
+    "tags": [
+      "Screen combat",
+      "Martial arts",
+      "Chinese martial arts",
+      "Hand-to-hand",
+      "Confined spaces",
+      "Choreography"
+    ]
   },
   {
     "id": "winter-soldier-elevator",
@@ -96,10 +126,16 @@
     "videoId": "KYATf2A5GCQ",
     "publisher": "Marvel Entertainment",
     "collection": "Marvel",
-    "sourceTitle": "Elevator Fight Scene — Official Clip",
+    "sourceTitle": "Elevator Fight Scene \u2014 Official Clip",
     "sourceUrl": "https://www.youtube.com/watch?v=KYATf2A5GCQ",
     "description": "A confined space, a growing confrontation. Watch first; bring your own questions.",
-    "image": "https://i.ytimg.com/vi/KYATf2A5GCQ/hqdefault.jpg"
+    "image": "https://i.ytimg.com/vi/KYATf2A5GCQ/hqdefault.jpg",
+    "tags": [
+      "Screen combat",
+      "Hand-to-hand",
+      "Confined spaces",
+      "Choreography"
+    ]
   },
   {
     "id": "avengers-thor-hulk",
@@ -110,10 +146,14 @@
     "videoId": "zCzkhuW0SQ8",
     "publisher": "Marvel Entertainment",
     "collection": "Marvel",
-    "sourceTitle": "Thor VS Hulk Fight Scene — Official Clip",
+    "sourceTitle": "Thor VS Hulk Fight Scene \u2014 Official Clip",
     "sourceUrl": "https://www.youtube.com/watch?v=zCzkhuW0SQ8",
     "description": "A meeting of very different movement qualities, ready for a closer look.",
-    "image": "https://i.ytimg.com/vi/zCzkhuW0SQ8/hqdefault.jpg"
+    "image": "https://i.ytimg.com/vi/zCzkhuW0SQ8/hqdefault.jpg",
+    "tags": [
+      "Screen combat",
+      "Performance"
+    ]
   },
   {
     "id": "infinity-war-new-york",
@@ -124,10 +164,14 @@
     "videoId": "CCWEkf24Mew",
     "publisher": "Marvel Entertainment",
     "collection": "Marvel",
-    "sourceTitle": "Iron Man, Spider-Man and Doctor Strange’s Park Fight — Official Clip",
+    "sourceTitle": "Iron Man, Spider-Man and Doctor Strange\u2019s Park Fight \u2014 Official Clip",
     "sourceUrl": "https://www.youtube.com/watch?v=CCWEkf24Mew",
     "description": "A shared frame, several characters and plenty of details to notice.",
-    "image": "https://i.ytimg.com/vi/CCWEkf24Mew/hqdefault.jpg"
+    "image": "https://i.ytimg.com/vi/CCWEkf24Mew/hqdefault.jpg",
+    "tags": [
+      "Screen combat",
+      "Ensemble action"
+    ]
   },
   {
     "id": "casino-royale-mollaka",
@@ -138,9 +182,64 @@
     "videoId": "NMNlIj3CU28",
     "publisher": "James Bond 007",
     "collection": "Beyond Marvel",
-    "sourceTitle": "CASINO ROYALE — Mollaka Chase",
+    "sourceTitle": "CASINO ROYALE \u2014 Mollaka Chase",
     "sourceUrl": "https://www.youtube.com/watch?v=NMNlIj3CU28",
     "description": "Two characters finding different routes through the same space.",
-    "image": "assets/casino-royale.jpg"
+    "image": "assets/casino-royale.jpg",
+    "tags": [
+      "Parkour",
+      "Chases",
+      "Stunt performance"
+    ]
+  },
+  {
+    "id": "star-wars-yoda-dooku",
+    "film": "Star Wars: Attack of the Clones",
+    "year": 2002,
+    "type": "Movie",
+    "title": "Yoda vs Count Dooku",
+    "videoId": "OG7sQfALtz8",
+    "publisher": "Star Wars",
+    "collection": "Star Wars",
+    "era": "Prequel trilogy",
+    "priority": true,
+    "sourceKind": "Official footage",
+    "sourceLabel": "Official scene clip",
+    "sourceTitle": "Yoda vs Count Dooku \u2014 official Star Wars clip",
+    "sourceUrl": "https://www.youtube.com/watch?v=OG7sQfALtz8",
+    "image": "https://i.ytimg.com/vi/OG7sQfALtz8/hqdefault.jpg",
+    "description": "A scene to compare across the three trilogies. Watch for movement, character, framing and rhythm; analysis has not been written yet.",
+    "tags": [
+      "Screen combat",
+      "Sword fighting",
+      "Lightsabers",
+      "Duel",
+      "Choreography"
+    ]
+  },
+  {
+    "id": "star-wars-rey-kylo",
+    "film": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "type": "Movie",
+    "title": "Rey vs Kylo Ren",
+    "videoId": "WbRU_0tgBtg",
+    "publisher": "Star Wars",
+    "collection": "Star Wars",
+    "era": "Sequel trilogy",
+    "priority": true,
+    "sourceKind": "Official footage",
+    "sourceLabel": "Official scene clip",
+    "sourceTitle": "Rey vs Kylo Ren \u2014 official Star Wars clip",
+    "sourceUrl": "https://www.youtube.com/watch?v=WbRU_0tgBtg",
+    "image": "https://i.ytimg.com/vi/WbRU_0tgBtg/hqdefault.jpg",
+    "description": "A scene to compare across the three trilogies. Watch for movement, character, framing and rhythm; analysis has not been written yet.",
+    "tags": [
+      "Screen combat",
+      "Sword fighting",
+      "Lightsabers",
+      "Duel",
+      "Choreography"
+    ]
   }
 ]

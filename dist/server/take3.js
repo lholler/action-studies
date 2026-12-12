@@ -1,0 +1,29 @@
+import {HttpError} from './model.js';
+import {normalizeTags,matchesTag} from './tags.js';
+export const MAX_TAKE_BYTES=25*1024*1024;
+const TYPES=['video/mp4','video/webm','video/quicktime','video/x-m4v'];
+const json=(value,status=200)=>Response.json(value,{status,headers:{'Cache-Control':'private, no-store','Vary':'Cookie','X-Content-Type-Options':'nosniff'}});
+function guard(request){if(request.headers.get('origin')!==new URL(request.url).origin||request.headers.get('X-Action-Studies')!=='editor')throw new HttpError(403,'This upload request is not allowed.');}
+async function document(request){if(!request.headers.get('content-type')?.startsWith('application/json'))throw new HttpError(400,'Upload details must be JSON.');const text=await request.text();if(text.length>12000)throw new HttpError(413,'These notes are too long.');try{return JSON.parse(text);}catch{throw new HttpError(400,'Invalid upload details.');}}
+const view=row=>({id:row.id,title:row.title,notes:row.notes,tags:JSON.parse(row.tags),createdAt:row.created_at,mime:row.mime,size:row.expected_size,videoUrl:`/api/take3/${row.id}/video`});
+async function limitedBody(request,expected){const length=Number(request.headers.get('content-length'));if(length&&length!==expected)throw new HttpError(400,'The file size does not match the selected video.');if(!request.body)throw new HttpError(400,'Choose a video first.');const reader=request.body.getReader(),parts=[];let size=0;try{while(true){const {value,done}=await reader.read();if(done)break;size+=value.length;if(size>expected||size>MAX_TAKE_BYTES){await reader.cancel();throw new HttpError(413,'The video exceeds its declared size or the 25 MB limit.');}parts.push(value);}}finally{reader.releaseLock();}if(size!==expected)throw new HttpError(400,'The upload was incomplete. Please retry.');const bytes=new Uint8Array(size);let offset=0;for(const p of parts){bytes.set(p,offset);offset+=p.length;}return bytes;}
+export async function handleTake3(request,env,user){
+ const url=new URL(request.url),method=request.method;
+ if(url.pathname==='/api/take3'&&method==='GET'){const rows=await env.DB.prepare("SELECT * FROM practice_takes WHERE owner_id=? AND status='ready' ORDER BY created_at DESC").bind(user.id).all();let takes=rows.results.map(view);const tag=url.searchParams.get('tag');if(tag)takes=takes.filter(t=>matchesTag(t,tag));return json(takes);}
+ if(!env.BUCKET)throw new HttpError(503,'Practice video storage is unavailable. Please try again shortly.');
+ if(url.pathname==='/api/take3'&&method==='POST'){
+  guard(request);const data=await document(request);const title=typeof data.title==='string'?data.title.trim().slice(0,160):'',tags=normalizeTags(data.tags);if(!title||!tags.length)throw new HttpError(400,'Add a title and at least one tag.');if(!TYPES.includes(data.mime))throw new HttpError(415,'Choose an MP4, WebM or MOV video.');if(!Number.isInteger(data.size)||data.size<1||data.size>MAX_TAKE_BYTES)throw new HttpError(413,'Choose a video up to 25 MB.');
+  const id=crypto.randomUUID(),key=`take3/${id}`,now=new Date().toISOString();
+  await env.DB.prepare('INSERT INTO practice_takes (id,owner_id,title,notes,tags,object_key,mime,file_name,expected_size,status,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)').bind(id,user.id,title,String(data.notes||'').slice(0,5000),JSON.stringify(tags),key,data.mime,String(data.fileName||'practice-video').slice(0,200),data.size,'pending',now).run();
+  return json({id,uploadUrl:`/api/take3/${id}/video`},201);
+ }
+ const match=url.pathname.match(/^\/api\/take3\/([a-f0-9-]{36})\/video$/);if(!match)throw new HttpError(404,'This practice take does not exist.');
+ const row=await env.DB.prepare('SELECT * FROM practice_takes WHERE id=? AND owner_id=?').bind(match[1],user.id).first();if(!row)throw new HttpError(404,'This practice take does not exist.');
+ if(method==='PUT'){
+  guard(request);if(row.status==='ready')throw new HttpError(409,'This take has already been uploaded.');if(request.headers.get('content-type')!==row.mime)throw new HttpError(415,'The video type does not match the selected file.');const bytes=await limitedBody(request,row.expected_size);await env.BUCKET.put(row.object_key,bytes,{httpMetadata:{contentType:row.mime}});await env.DB.prepare("UPDATE practice_takes SET status='ready' WHERE id=? AND owner_id=?").bind(row.id,user.id).run();return json({take:view(row)},201);
+ }
+ if(!['GET','HEAD'].includes(method))throw new HttpError(405,'This video request is not supported.');if(row.status!=='ready')throw new HttpError(404,'This take has not finished uploading.');
+ const rangeHeader=request.headers.get('range');let range;
+ if(rangeHeader){const m=rangeHeader.match(/^bytes=(\d*)-(\d*)$/);if(!m||(!m[1]&&!m[2]))return new Response(null,{status:416,headers:{'Content-Range':`bytes */${row.expected_size}`,'Cache-Control':'private, no-store'}});let start=m[1]?Number(m[1]):Math.max(0,row.expected_size-Number(m[2]));let end=m[1]?(m[2]?Math.min(Number(m[2]),row.expected_size-1):row.expected_size-1):row.expected_size-1;if(start>end||start>=row.expected_size)return new Response(null,{status:416,headers:{'Content-Range':`bytes */${row.expected_size}`,'Cache-Control':'private, no-store'}});range={offset:start,length:end-start+1};}
+ const object=await env.BUCKET.get(row.object_key,range?{range}:undefined);if(!object)throw new HttpError(404,'This video file is unavailable.');const headers={'Content-Type':row.mime,'Content-Length':String(range?.length||row.expected_size),'Accept-Ranges':'bytes','Cache-Control':'private, no-store','Vary':'Cookie','X-Content-Type-Options':'nosniff','Content-Disposition':'inline'};if(range)headers['Content-Range']=`bytes ${range.offset}-${range.offset+range.length-1}/${row.expected_size}`;return new Response(method==='HEAD'?null:object.body,{status:range?206:200,headers});
+}

@@ -8,9 +8,17 @@
 
 The public homepage is a vertical, scrollable watch feed of sourced clips. Select **Study this sequence** to enter the private editor. Notes autosave to the database. **Note this moment** pauses the YouTube player and captures a clip-relative timestamp. A publication preview separates private drafts from public studies. Publishing adds the reviewed notes to the searchable library immediately, without a deployment.
 
-The watch queue includes official scene clips and clearly labelled research references from Marvel Entertainment, James Bond 007, Star Wars and HBO. The first three priorities are the Trial of Seven, Luke vs Vader on Bespin, and Brienne vs the Hound. HBO making-of and cast-commentary references are explicitly distinguished from uninterrupted scene footage. Footage is embedded from its publisher; the project does not download or host movie video. Embedding and autoplay can be limited by the publisher, browser or region; every clip includes a direct source link. Playback starts after a visitor selects a scene, then follows the feed with one player active at a time.
+The watch queue includes official scene clips and clearly labelled research references from Marvel Entertainment, James Bond 007, Star Wars and HBO. Priorities include the Trial of Seven, Brienne vs the Hound, and one Star Wars duel per trilogy: Yoda vs Count Dooku (2002), Luke vs Vader on Bespin (1980), and Rey vs Kylo Ren (2015). HBO making-of and cast-commentary references are explicitly distinguished from uninterrupted scene footage. Footage is embedded from its publisher; the project does not download or host movie video. Embedding and autoplay can be limited by the publisher, browser or region; every clip includes a direct source link. Playback starts after a visitor selects a scene, then follows the feed with one player active at a time.
 
 The six original sample studies remain explicitly illustrative. They are separate from real editor-published research. No test breakdowns are included in the live database.
+
+## Tags and Take3
+
+Tags are the shared navigation layer for watch references, public studies and private practice takes. Start in **Tags**, or select several tags in the library using **Match all** / **Match any**. Search and filters have shareable URL state. Chinese martial arts is a child of Martial arts and is assigned to the Shang-Chi bus reference. Canonical labels, aliases and grouping live in `worker/tags.js`; unrecognized custom tags are allowed. Legacy discipline, movement and cinematography fields remain searchable. Tags describe research topics, not verified production methods.
+
+Every tag page places **Take3**, Lilian’s private practice videos and learning notes, above **Movie references & examples**. The owner can upload MP4, WebM or MOV files up to 25 MiB. Playback support depends on the video codec. Take metadata is stored in D1; video bytes are stored in private R2 and served only after owner authorization, with byte ranges for seeking. Pending uploads never appear as completed takes. Practice videos are never published by the breakdown publication flow. Local preview files persist in ignored `.local/practice/`.
+
+`content/references.json` contains recent-film suggestions with official links and proposed study questions, clearly distinguished from completed analysis. The Star Wars comparison page links three official excerpts and common viewing questions without inventing analysis or credits.
 
 ## Run locally
 
@@ -45,13 +53,13 @@ Draft revisions prevent one tab from silently overwriting another. Publications 
 
 ## Hosted identity and configuration
 
-Sites supplies authenticated visitor headers and handles `/signin-with-chatgpt`, `/signout-with-chatgpt` and the callback. The Worker authorizes every editor read and write against a server-side `EDITOR_EMAIL` secret, plus the authenticated site-specific user ID. Sign-in alone does not grant editing access. The Site remains publicly readable. Write requests require same-origin JSON and an editor request header.
+Sites supplies authenticated visitor headers and handles `/signin-with-chatgpt`, `/signout-with-chatgpt` and the callback. The Worker authorizes every editor read and write against a server-side `EDITOR_EMAIL` secret, plus the authenticated site-specific user ID. Sign-in alone does not grant editing access. The Site remains publicly readable. Writes require the same origin and an editor request header; metadata uses JSON, and video uploads use validated video MIME types with a capped request body.
 
-Configure `EDITOR_EMAIL` through the native Sites environment tool. Never put an editor email, token or runtime secret in browser code or source metadata. `.openai/hosting.json` declares the `DB` D1 binding. Sites provisions D1 and applies the generated migrations during publication. For local schema changes, run `npm run db:generate`, inspect the generated SQL, and restart the local preview to apply pending local migrations. Applied migrations must not be modified.
+Configure `EDITOR_EMAIL` through the native Sites environment tool. Never put an editor email, token or runtime secret in browser code or source metadata. `.openai/hosting.json` declares the `DB` D1 and `BUCKET` R2 bindings. Sites provisions storage and applies the generated migrations during publication. For local schema changes, run `npm run db:generate`, inspect the generated SQL, and restart the local preview to apply pending local migrations. Applied migrations must not be modified.
 
 ## Checks
 
-`npm run check` validates the repository content and assets. `npm test` runs the Worker against isolated in-memory SQLite databases and verifies private access boundaries, CSRF rejection, draft persistence, stale-write conflicts, publication validation, idempotency, public snapshots, history and Markdown portability. Browser QA covers playback, scrolling, timestamp capture, sign-in, saving, preview and publication in a separate local database.
+`npm run check` validates the repository content and assets. `npm test` runs the Worker against isolated in-memory SQLite databases and verifies private access boundaries, CSRF rejection, draft persistence, stale-write conflicts, publication validation, idempotency, public snapshots, history, Markdown portability, tag inheritance, and private practice upload/streaming boundaries. Browser QA covers playback, scrolling, timestamp capture, sign-in, saving, preview and publication in a separate local database.
 
 ## Rights and purpose
 

@@ -8,6 +8,13 @@
       "when": 1797104352244,
       "tag": "0000_previous_dazzler",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797114443151,
+      "tag": "0001_fancy_medusa",
+      "breakpoints": true
     }
   ]
 }
